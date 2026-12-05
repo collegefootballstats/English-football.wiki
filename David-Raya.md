@@ -30,5 +30,5 @@ Après le transfert de Jason Steele vers Sunderland, relégué de Premier League
 <img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/76c789bf-67e5-4790-8973-7efe5c0d2435" />
 David Raya en 2018-2019
 
-Raya dispute 41 matchs de Championship cette année-là. Lors du match contre West Bromwich Albion le 27 octobre 2018
+Raya dispute 41 matchs de Championship cette année-là. Lors du match contre West Bromwich Albion le 27 octobre 2018, il est victime d'une collsion : en voulant récupérer une passe en profondeur
 
