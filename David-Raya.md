@@ -37,12 +37,37 @@ Raya dispute 41 matchs de Championship cette année-là. Lors du match contre We
 <img width="270" height="405" alt="image" src="https://github.com/user-attachments/assets/6b109048-7b17-4458-ba3f-4d0ae7d76754" />
 Raya pour la saison 2019-2020
 
-Le 6 juillet, David Raya quitte Blackburn et signe un contrat professionnel de 4 ans avec Brentford, club qui a terminé 11ème de Championship l'année précédente. Le montant de son contrat n'a pas été divulgué mais s'élèverait à 3 millions de livres sterling. Il est titulaire pour les 46 matchs de Championship de la saison, encaissant 38 buts, soit 0, 71 but par match. Il n'est en revanche pas titulaire pour les 2 matchs de FA Cup, où Brentford est éliminé par Leicester City (Premier League) au 4ème tour, ni pour l'EFL Cup, où son équipe est éliminée par Cambridge United (EFL League Two) dès le premier tour. Ses performances lui valent d'être élu Gardien de l'année lors de London Football Awards 2020 en avril 2020. Il partage aussi le Gant d'Or de l'EFL avec le gardien de Millwall Bartosz Białkowski : il n'a en effet pas encaissé de but durant 16 matchs. Brentford finit 3ème et se qualifie donc pour les barrages de Championship. Après les victoires à la fois en match aller et retour contre Swansea City, ils perdent contre Fulham en finale. Raya a été titulaire pour tous les matchs de barrage.
+Le 6 juillet, David Raya quitte Blackburn et signe un contrat professionnel de 4 ans avec Brentford, club qui a terminé 11ème de Championship l'année précédente. Le montant de son contrat n'a pas été divulgué mais s'élèverait à 3 millions de livres sterling. Il est titulaire pour les 46 matchs de Championship de la saison, encaissant 38 buts, soit environ 0, 82 but par match. Il n'est en revanche pas titulaire pour les 2 matchs de FA Cup, où Brentford est éliminé par Leicester City (Premier League) au 4ème tour, ni pour l'EFL Cup, où son équipe est éliminée par Cambridge United (EFL League Two) dès le premier tour. Ses performances lui valent d'être nominé pour le prix du Gardien de l'année lors des London Football Awards 2020 en avril 2020. Il partage aussi le Gant d'Or de l'EFL avec le gardien de Millwall Bartosz Białkowski : il n'a en effet pas encaissé de but durant 16 matchs. Brentford finit 3ème et se qualifie donc pour les barrages de Championship. Après les victoires à la fois en match aller et retour contre Swansea City, ils perdent contre Fulham en finale. Raya a été titulaire pour tous les matchs de barrage.
 
 8. 2020-2021
 
 <img width="270" height="405" alt="image" src="https://github.com/user-attachments/assets/1ec3d05f-b00c-420a-987b-02de2caee112" />
 Portrait pour la saison 2020-2021
+
+Même s'il est blessé et rate les premiers matchs de la saison, Raya joue 42 matchs de Champonship, dont 16 sans encaisser de but. Il encaisse 36 buts, soit environ 0, 86 but par match. Il ne joue ne revanche aucun match de FA Cup, où Brentford est éliminé au 4ème tour par Leicester City. Il est titulaire lors de 3 des 6 matchs d'EFL Cup que joue son équipe. Brentford est éliminé par Tottenham Hotspur en demi-finales. Raya est capitaine de l'équipe pour le 3ème et 4ème tour de l'EFL Cup. Il est le gardien qui a tenté le plus de passes en EFL Championship à la fin de la saison, soit 300 de plus que tout autre gardien, cela en raison de son rôle de libéro. En tant que troisième de Championship, Brentford se qualifie pour les barrages et après 2 victoires en aller et en retour contre Bournemouth, gagne la finale de barrages contre Swansea City. David Raya est titulaire pour ces 3 matchs. Brentford est donc promu en Premier League.
+
+9. 2021-2022
+
+<img width="270" height="405" alt="image" src="https://github.com/user-attachments/assets/635c386e-94de-4a6e-a6ed-6cd2e7ec7a68" />
+David Raya pour la saison 2021-2022
+
+Pour la première saison en Premier League de Brentford depuis 75 ans, Raya est titulaire. Mais il se blesse au ligament croisé postérieur lors du match contre Leicester City le 24 octobre 2021 et rate 14 matchs. Il reprend l'entraînement le 10 janvier 2022 et rejoue à partir du 5 février 2022, lors du match contre Everton dans le cadre de la FA Cup. Il joue 24 matchs de Premier League, dont 8 sans encaisser de but. Il encaisse 27 buts, soit 1, 125 but par match. il joue aussi le dernier des 2 matchs de FA Cup contre Everton (4ème tour), où son équipe est éliminée. Il ne joue en revanche aucun match d'EFL Cup, restant sur le banc lors du match de 3ème tour contre Oldham (EFL League Two). Brentford est éliminé en quarts de finale par leurs adversaires de Premier League de Chelsea. En mars 2022, il est convoqué par l'équipe nationale espagnole pour 2 matchs amicaux. Brentford finit 11ème cette saison-là.
+
+10. 2022-2023
+
+<img width="270" height="405" alt="image" src="https://github.com/user-attachments/assets/ca667ef6-9222-4650-8cf3-9953fec3ea74" />
+David Raya pour la saison 2022-2023
+
+Raya est titulaire pour les 38 matchs de Premier League de Brentford. Il n'encaisse pas de but durant 12 matchs et encaisse 46 buts, soit environ 1, 21 but par match. Il ne joue en revanche aucun match de FA Cup, où Brentford est éliminé au 3ème tour par West Ham United, autre club de Premier League. Il joue un match d'EFL Cup contre Gillingham (EFL League One), celui du 3ème tour, où son équipe perd. Il n'a pas joué le match du 2ème tour de l'EFL Cup. Raya a été nominé pour le titre de joueur de Premier League du mois en mars 2023. Il n'a pas prolongé son contrat à la fin de la saison. Il était le gardien qui avait effectué le plus d'arrêts (154) et qui en avait réussi la plus grande partie (77%) selon Opta Sports: il est ainsi devenu le seul gardien à avoir fait ces deux records en une saison depuis qu'Opta suit la compétition, soit depuis 2003.
+
+11. 2023-2024
+
+<img width="270" height="405" alt="image" src="https://github.com/user-attachments/assets/5d78c237-f5ac-4177-80ae-9aeb362e86d5" />
+David Raya en 2023-2024
+
+Le 15 ao
+
+   
 
 
     
