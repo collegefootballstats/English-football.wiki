@@ -44,5 +44,6 @@ Le 6 juillet, David Raya quitte Blackburn et signe un contrat professionnel de 4
 <img width="270" height="405" alt="image" src="https://github.com/user-attachments/assets/1ec3d05f-b00c-420a-987b-02de2caee112" />
 Portrait pour la saison 2020-2021
 
+
     
 
