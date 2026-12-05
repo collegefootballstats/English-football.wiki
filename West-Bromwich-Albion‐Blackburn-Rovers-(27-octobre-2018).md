@@ -135,7 +135,12 @@ Jack Rodwell, de Blackburn, est remplacé par Lewis Travis à la 58ème minute �
 
 À la 82ème minute, Jay Rodríguez, de WBA, a accidentellement touché au visage avec le haut de sa chaussure droite le portier de Blackburn, David Raya, qui glissait hors de la ligne pour récupérer une passe en profondeur. Raya a été amené à l'hôpital et évacué sur civière. Comme Blackburn avait effectué les 3 remplacements autorisés, Le milieu de terrain Richard Smallwood a du prendre la place de Raya. Malgré ce désavantage numérique, West Bromwich n'a pas réussi à mener jusqu'à la fin du match. David Raya n'a que manqué le match contre Queens Park Rangers et a rejoué dès le 10 novembre. Il a bénéficié d'une chirurgie réparatrice à la fin de la saison.
 
+<img width="624" height="351" alt="image" src="https://github.com/user-attachments/assets/f2b03c1a-54a8-4e93-931e-b5c9b704ec5e" />
+David Raya est évacué suite à l'incident de la 82ème minute.
+
 WBA effectue son dernier remplacement à la 87ème minute quand Hal Robson-Kanu remplace Kyle Bartley. 
+
+
 
 5. Conséquences
 
