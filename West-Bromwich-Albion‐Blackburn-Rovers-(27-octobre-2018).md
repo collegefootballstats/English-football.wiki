@@ -1,6 +1,4 @@
-Les Blackburn Rovers et West Bromwich Albion se sont affrontés le 27 octobre 2018 dans le cadre de la saison 2018-2019 de l'EFL Championship aux Hawthorns, le stade de WBA. Ils ont fait nul 1 partout.
-
-
+Les Blackburn Rovers (9èmes de Championship) et West Bromwich Albion (4èmes de Championship) se sont affrontés le 27 octobre 2018 dans le cadre de la saison 2018-2019 de l'EFL Championship aux Hawthorns, le stade de WBA. Ils ont fait nul 1 partout.
 
 1. Composition de WBA
 
@@ -62,7 +60,8 @@ Banc
 17 Oliver Burke
 <img width="34" height="20" alt="scotland" src="https://github.com/user-attachments/assets/35819ed1-afea-44f5-93fb-2a1f34143bfd" />
 
-
+Manager : Darren Moore
+<img width="34" height="17" alt="jamaica" src="https://github.com/user-attachments/assets/257dacb7-400f-4ece-a63f-0f92430c6d00" />
 
 2. Composition des Blackburn Rovers
 
@@ -124,12 +123,23 @@ Banc
 19 Ben Brereton
 <img width="36" height="22" alt="england" src="https://github.com/user-attachments/assets/afe901c3-b705-4988-82d7-ee11548109ac" />
 
+Manager : Tony Mowbray
+
 3. Résumé de la première mi-temps
 
-Le match a commencé à 16 heures. 23 820 supporters étaient présents. Charlie Mulgrew, de Blackburn, a été remplacé à la 16ème minute par Amari'i Bell. À la 17ème minute, Kyle Bartley, de West Bromwich, a reçu un carton jaune pour une faute. Kasey Palmer, de Blackburn, en a reçu un autre à la 22ème minute. Grâce à une passe décisive de Matt Phillips, Craig Dawson a marqué un but pour Blackburn à la 40ème minute.
+Le match a commencé à 16 heures. 23 820 supporters étaient présents. Charlie Mulgrew, de Blackburn, a été remplacé à la 16ème minute par Amari'i Bell à cause d'une blessure. À la 17ème minute, Kyle Bartley, de West Bromwich, a reçu un carton jaune pour une faute. Kasey Palmer, de Blackburn, en a reçu un autre à la 22ème minute. Grâce à une passe décisive de Matt Phillips, Craig Dawson a marqué un but de la tête pour West Bromwich sur une passe de Matt Phillips à la 40ème minute. WBA mène à la fin de la mi-temps.
 
+4. Résumé de la 2ème mi-temps
 
+Jack Rodwell, de Blackburn, est remplacé par Lewis Travis à la 58ème minute à cause d'une blessure. WBA effectue son premier remplacement quand Bakary Sako est remplacé par Wes Hoolahan à la 61ème minute. Kasey Palmer, des Rovers, est remplacé à la 67ème minute par Adam Armstrong. Mais à la 71ème, Blackburn égalise grâce à un but du pied droit de Harrison Reed à la 71ème minute. Chris Brunt, de West Bromwich, entre en jeu à la place de Harvey Barnes à la 76ème minute.  
 
+À la 82ème minute, Jay Rodríguez, de WBA, a accidentellement touché au visage avec le haut de sa chaussure droite le portier de Blackburn, David Raya, qui glissait hors de la ligne pour récupérer une passe en profondeur. Raya a été amené à l'hôpital et évacué sur civière. Comme Blackburn avait effectué les 3 remplacements autorisés, Le milieu de terrain Richard Smallwood a du prendre la place de Raya. Malgré ce désavantage numérique, West Bromwich n'a pas réussi à mener jusqu'à la fin du match. David Raya n'a que manqué le match contre Queens Park Rangers et a rejoué dès le 10 novembre. Il a bénéficié d'une chirurgie réparatrice à la fin de la saison.
+
+WBA effectue son dernier remplacement à la 87ème minute quand Hal Robson-Kanu remplace Kyle Bartley. 
+
+5. Conséquences
+
+Suite à la victoire de Norwich (6ème) contre Brentford et à celle de Swansea City (10ème) contre Reading, Ces deux équipes remontent chacune de 2 places. Blackburn redescend de 2 places zt devient 111ème tandis que West Bromwich redescend à la 5ème place. 
 
 
 
