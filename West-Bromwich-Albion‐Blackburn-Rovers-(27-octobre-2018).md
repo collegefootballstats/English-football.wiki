@@ -139,7 +139,7 @@ WBA effectue son dernier remplacement à la 87ème minute quand Hal Robson-Kanu 
 
 5. Conséquences
 
-Suite à la victoire de Norwich (6ème) contre Brentford et à celle de Swansea City (10ème) contre Reading, Ces deux équipes remontent chacune de 2 places. Blackburn redescend de 2 places zt devient 111ème tandis que West Bromwich redescend à la 5ème place. 
+Suite à la victoire de Norwich (6ème) contre Brentford et à celle de Swansea City (10ème) contre Reading, Ces deux équipes remontent chacune de 2 places. Blackburn redescend de 2 places et devient 111ème tandis que West Bromwich redescend à la 5ème place. 
 
 
 
