@@ -65,10 +65,16 @@ Raya est titulaire pour les 38 matchs de Premier League de Brentford. Il n'encai
 <img width="270" height="405" alt="image" src="https://github.com/user-attachments/assets/5d78c237-f5ac-4177-80ae-9aeb362e86d5" />
 David Raya en 2023-2024
 
-Le 15 ao
+Le 15 août 2023, Raya est prêté à Arsenal pour un montant de 3 millions de livres sterling assorti d'une option d'achat de 27 millions. Il signe aussi un contrat de 2 ans avec Brentford dans la foulée, avec une option d'une année supplémentaire. Il fait ses débuts pour Arsenal le 17 septembre 2023 lors d'un match contre Everton (victoire 0-1 à l'extérieur) et en Ligue des Champions et à domicile le 20 du même mois contre le PSV Eindhoven (victoire 4-0). 
+Bien que des doutes soient exprimés sur sa position de titulaire après le North London Derby (nul 2-2) le 24 septembre 2023, où ses performances ont été mitigées, il convainc tout de même, surtout après avoir arrêté 2 penalties lors du huitième de finale retour de Ligue des Champions contre Porto le 12 mars 2024, gagné 4-2 aux tirs aux buts. Arsenal atteint ainsi les quarts de finale, ce qui n'était pas arrivé depuis 2010. L'équipe perd face au Bayern München 3-2 en tout. David Raya participe à 9 rencontres de Ligue des Champions sur 10. Il joue 32 matchs de Premier League, encaissant 24 buts, soit 0,75 par match. Il réalise une série de 7 clean sheets, dépassant le record de Premier League établi par Edwin van der Sar en 2008-2009 avec Manchester United (6). Il est nommé meilleur gardien de Premier League pour la saison en raison de ses 16 matchs sans encaisser de but, devenant le 3ème gardien d'Arsenal à obtenir cette récompense (après Wojciech Szczęsny et Petr Čech) et le 3ème gardien espagnol à la recevoir (après Pepe Reina et David de Gea). Il est aussi nommé dans l'équipe-type de Premier League de la saison. Il n'est en revanche pas appelé pour la FA Cup, où Arsenal perd son premier match face à son adversaire de Premier League Liverpool au 3ème tour ni pour les 2 matchs d'EFL Cup, où son équipe est éliminée au 4ème tour par un autre club de Premier League, West Ham United.
 
-   
+12. 2024-2025
 
+<img width="570" height="536" alt="image" src="https://github.com/user-attachments/assets/1b148a77-c4fc-46ba-b605-afe6e0e7bb89" />
+David Raya en 2024-2025
+
+     
+ 
 
     
 
