@@ -73,7 +73,7 @@ Bien que des doutes soient exprimés sur sa position de titulaire après le Nort
 <img width="570" height="536" alt="image" src="https://github.com/user-attachments/assets/1b148a77-c4fc-46ba-b605-afe6e0e7bb89" />
 David Raya en 2024-2025
 
-Raya signe définitivement à Arsenal depuis Brentford le 4 juillet 2024. Il joue 38 matchs de Premier League et y encaisse 34 buts, soit environ 0, 89 but par match. Il n'encaisse pas de but durant  
+Raya signe définitivement à Arsenal depuis Brentford le 4 juillet 2024. Il joue 38 matchs de Premier League et y encaisse 34 buts, soit environ 0, 89 but par match. Il n'encaisse pas de but durant 
      
  
 
