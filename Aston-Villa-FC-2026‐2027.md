@@ -28,3 +28,5 @@ Attaquants
 <img width="542" height="229" alt="image" src="https://github.com/user-attachments/assets/4294769a-d4f3-431f-a0bc-0650b5c8fe14" />
 
 Nicolas Jackson, Tammy Abraham, Brian Madjo
+
+2-Pré-saison
