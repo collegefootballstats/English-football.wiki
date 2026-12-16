@@ -73,7 +73,21 @@ Bien que des doutes soient exprimés sur sa position de titulaire après le Nort
 <img width="570" height="536" alt="image" src="https://github.com/user-attachments/assets/1b148a77-c4fc-46ba-b605-afe6e0e7bb89" />
 David Raya en 2024-2025
 
-Raya signe définitivement à Arsenal depuis Brentford le 4 juillet 2024. Il joue 38 matchs de Premier League et y encaisse 34 buts, soit environ 0, 89 but par match. Il n'encaisse pas de but durant 
+Raya signe définitivement à Arsenal depuis Brentford le 4 juillet 2024. Il joue 38 matchs de Premier League et y encaisse 34 buts, soit environ 0, 89 but par match. Il n'encaisse pas de but durant 13 matchs. Il prend 3 cartons jaunes en Premier League. Lors du match contre Ipswich Town le 27 décembre 2024, Raya réalise un clean sheet, son 23ème en 50 matchs, devenant le gardien d'Arsenal à réaliser le plus de clean sheets pour ses 50 premiers matchs, dépassant le record de 1993 de David Seeman (22). Il joue l'unique match de FA Cup de son équipe, où Arsenal est éliminé 4-6 aux tirs aux buts par Manchester United, autre club de Premier League, au 3ème tour et 3 des 5 matchs d'EFL Cup de son équipe, où Arsenal est éliminé par Newcastle United (aussi en Premier League). Il joue 13 matchs de Ligue des Champions sur 13 ; Arsenal finit par être éliminé par le PSG (FRA, Ligue 1) en demi-finales. Il finit par être nommé meilleur gardien de Premier League avec Matz Sels (Nottingham Forrest), remportant ainsi ce titre pour la deuxième fois. Arsenal finit 2ème de Premier League cette saison-là.
+
+13. 2025-2026
+
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/8e840e66-5f65-4034-a059-d7daf257119e" />
+David Raya en 2025-2026
+
+David Raya joue 37 matchs de Premier League. Il encaisse 26 buts, soit environ 0, 702 but par match. Il réalise 19 clean sheets. Après le match de Ligue des Champions contre le Slavia Praha (victoire 3-0) le 4 novembre 2025, il atteint le cap de 50 clean sheets en le moins de matchs (110), battant un nouveau record au sein de l'équipe. Il prend un carton jaune le 17 septembre 2025 contre Manchester United. Arsenal finit champion d'Angleterre et obtient pour la 3ème fois le titre de meilleur gardien de Premier League à la fin de l'année, pour la troisième fois d'affilée, devenant le 4ème gardien à le faire, après Pepe Reina (Liverpool), Joe Hart (Manchester City) et Ederson (Manchester City). Il joue 14 matchs de Ligue des Champions sur 15. Arsenal atteint la finale de la compétition mais est éliminé par le PSG. L'équipe finit en revanche championne de Premier League. Raya est nommé dans l'équipe-type de Premier League à la fin de la saison. Il ne joue aucun des 6 matchs d'EFL Cup d'Arsenal (défaite en finale 0-2 face à Manchester City, club de Premier League) ni en FA Cup (défaite en quarts face à Southampton, équipe de Championship). 
+
+14-Équipe nationale
+
+N'ayant pas évolué dans des championnats reconnus, David Raya n'a jamais été convoqué  dans les équipes de jeunes espagnoles. Après de bonnes performances avec Brentford lors de la saison 2021-2022, il a reçu sa première convocation en équipe nationale A en mars 2022 pour 2 matchs amicaux. Il fait ses débuts le 26 mars 2022 contre l'Albanie (victoire 2-1). Il a été connvoqué 67 fois en équipe nationale espagnole, mais n'a qu'été titulaire 12 fois, et est entré en cours de jeu 2 fois. 
+
+ 
+
      
  
 
