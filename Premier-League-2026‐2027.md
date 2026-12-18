@@ -7,4 +7,6 @@ La Premier League 2026-2027 a débuté le 21 août 2026 et se terminera normalem
 1. Clubs participants
 <img width="951" height="774" alt="image" src="https://github.com/user-attachments/assets/a17d2e1e-316d-4868-be77-6eda351eb94c" />
 
-2. Résultats journée 1
+20 clubs participent : Arsenal, Manchester City, Manchester United, Aston Villa, Liverpool, Bournemouth, Sunderland, Brighton&Hove Albion, Brentford, Chelsea, Fulham, Newcastle United, Everton, Leeds United, Crystal Palace, Nottingham Forrest, Tottenham Hotspur, Coventry City, Ipswich Town et Hull City 
+
+2. 
